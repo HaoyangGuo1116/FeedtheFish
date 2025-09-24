@@ -25,7 +25,7 @@ struct ContentView: View {
     
     @State private var shakeFlag = false
     
-    @State private var rot: Angle = .zero        // 手势当前旋转
+    @State private var rot: Angle = .zero
     @State private var rotAccum: Angle = .zero
     
     let stomachLimit = 30
